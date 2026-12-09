@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อริสา ยางนอก (ฟ้า) | Portfolio - เทคนิคการแพทย์</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Prompt & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            900: '#134e4a',
+                        },
+                        slate: {
+                            850: '#1e293b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-900">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200/80 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 group">
+                <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center font-bold text-lg shadow-sm group-hover:bg-brand-700 transition-colors">
+                    A
+                </div>
+                <span class="font-semibold text-slate-900 tracking-tight">ARISA.Y</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-brand-600 transition-colors">เกี่ยวกับฉัน</a>
+                <a href="#inspiration" class="hover:text-brand-600 transition-colors">แรงบันดาลใจ</a>
+                <a href="#education" class="hover:text-brand-600 transition-colors">การศึกษา & เกรด</a>
+                <a href="#activities" class="hover:text-brand-600 transition-colors">ผลงาน & จิตอาสา</a>
+                <a href="#contact" class="px-4 py-2 rounded-full bg-slate-900 text-white hover:bg-brand-600 transition-colors shadow-sm">
+                    ติดต่อฉัน
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="#about" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-600">เกี่ยวกับฉัน</a>
+            <a href="#inspiration" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-600">แรงบันดาลใจ</a>
+            <a href="#education" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-600">การศึกษา & เกรด</a>
+            <a href="#activities" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-600">ผลงาน & จิตอาสา</a>
+            <a href="#contact" class="block px-3 py-2.5 rounded-lg text-base font-medium text-brand-600 bg-brand-50 mt-2">ติดต่อฉัน</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-28 pb-16 md:pt-36 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 border border-brand-100 text-brand-700 text-xs sm:text-sm font-medium">
+                    <i data-lucide="microscope" class="w-4 h-4"></i>
+                    <span>แฟ้มสะสมผลงาน • คณะวิทยาศาสตร์ สาขาเทคนิคการแพทย์</span>
+                </div>
+                
+                <h1 class="text-3xl sm:text-5xl font-bold text-slate-900 leading-tight tracking-tight">
+                    นางสาวอริสา ยางนอก
+                    <span class="block text-xl sm:text-2xl font-normal text-slate-500 mt-2">
+                        ระดับชั้นมัธยมศึกษาปีที่ 6 • แผนการเรียนวิทยาศาสตร์-คณิตศาสตร์
+                    </span>
+                </h1>
+
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    มุ่งมั่นสู่เส้นทางนักเทคนิคการแพทย์ ณ <strong class="font-semibold text-slate-800">มหาวิทยาลัยนครพนม</strong> ด้วยความรักในวิทยาศาสตร์ การทดลองในห้องปฏิบัติการ และประสบการณ์จิตอาสาในโรงพยาบาล
+                </p>
+
+                <blockquote class="border-l-4 border-brand-500 pl-4 py-1 italic text-slate-700 bg-white rounded-r-xl p-4 shadow-sm border border-slate-100">
+                    “ไม่มีอะไร <span class="text-brand-600 font-semibold">หนักเกินรับไหว</span> หากว่าเรา <span class="text-brand-600 font-semibold">มีเป้าหมาย</span> ที่ชัดเจน”
+                </blockquote>
+
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#activities" class="px-6 py-3 rounded-xl bg-brand-600 text-white font-medium hover:bg-brand-700 transition-all shadow-sm hover:shadow flex items-center gap-2">
+                        <span>ดูผลงานและเกียรติบัตร</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#education" class="px-6 py-3 rounded-xl bg-white text-slate-700 border border-slate-200 font-medium hover:bg-slate-50 transition-all flex items-center gap-2">
+                        <span>ผลการเรียน (GPAX 3.54)</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Card / Profile Summary -->
+            <div class="lg:col-span-5">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-brand-50 rounded-bl-full -z-0"></div>
+                    
+                    <div class="relative z-10 flex flex-col items-center text-center">
+                        <!-- Profile Placeholder (สามารถเปลี่ยน src เป็นรูปโปรไฟล์จริงของคุณได้) -->
+                        <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl overflow-hidden bg-slate-100 border-4 border-white shadow-md mb-5">
+                            <img src="https://placehold.co/400x400/0d9488/ffffff?text=Arisa+(Fah)" 
+                                 alt="นางสาวอริสา ยางนอก" 
+                                 class="w-full h-full object-cover">
+                        </div>
+
+                        <h2 class="text-xl font-bold text-slate-900">อริสา ยางนอก (ฟ้า)</h2>
+                        <p class="text-sm text-slate-500 mt-1">โรงเรียนเทศบาล ๑ (สำนักงานสลากกินแบ่งรัฐบาลอุปถัมภ์)</p>
+
+                        <div class="w-full grid grid-cols-3 gap-3 mt-6 pt-6 border-t border-slate-100">
+                            <div class="p-3 rounded-2xl bg-slate-50">
+                                <div class="text-xl sm:text-2xl font-bold text-brand-600">3.54</div>
+                                <div class="text-xs text-slate-500 mt-0.5">GPAX (4 เทอม)</div>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-slate-50">
+                                <div class="text-xl sm:text-2xl font-bold text-slate-800">10 วัน</div>
+                                <div class="text-xs text-slate-500 mt-0.5">จิตอาสา รพ.</div>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-slate-50">
+                                <div class="text-xl sm:text-2xl font-bold text-amber-500">2 เหรียญทอง</div>
+                                <div class="text-xs text-slate-500 mt-0.5">โครงงานวิทย์ฯ</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Family Section -->
+    <section id="about" class="py-16 bg-white border-y border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-brand-600 font-semibold text-sm tracking-wider uppercase">Profile</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">ประวัติส่วนตัวและครอบครัว</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Personal Info -->
+                <div class="md:col-span-2 bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-100">
+                    <h3 class="text-lg font-semibold text-slate-900 mb-5 flex items-center gap-2">
+                        <i data-lucide="user" class="w-5 h-5 text-brand-600"></i>
+                        ข้อมูลพื้นฐาน
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm">
+                        <div>
+                            <span class="text-slate-400 block">ชื่อ - นามสกุล</span>
+                            <span class="font-medium text-slate-800 text-base">นางสาว อริสา ยางนอก</span>
+                        </div>
+                        <div>
+                            <span class="text-slate-400 block">ชื่อเล่น</span>
+                            <span class="font-medium text-slate-800 text-base">ฟ้า</span>
+                        </div>
+                        <div>
+                            <span class="text-slate-400 block">วัน/เดือน/ปีเกิด</span>
+                            <span class="font-medium text-slate-800 text-base">18 กันยายน พ.ศ. 2550</span>
+                        </div>
+                        <div>
+                            <span class="text-slate-400 block">เชื้อชาติ / สัญชาติ</span>
+                            <span class="font-medium text-slate-800 text-base">ไทย / ไทย</span>
+                        </div>
+                        <div>
+                            <span class="text-slate-400 block">แผนการเรียน</span>
+                            <span class="font-medium text-slate-800 text-base">วิทยาศาสตร์ - คณิตศาสตร์</span>
+                        </div>
+                        <div>
+                            <span class="text-slate-400 block">คติประจำใจ</span>
+                            <span class="font-medium text-brand-700 text-base">“เดินช้าได้ แต่ห้ามถอยหลัง”</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-6 border-t border-slate-200/70">
+                        <span class="text-slate-400 text-sm block mb-3">งานอดิเรก</span>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-sm flex items-center gap-1.5">
+                                <i data-lucide="trophy" class="w-3.5 h-3.5 text-brand-600"></i> เล่นกีฬา
+                            </span>
+                            <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-sm flex items-center gap-1.5">
+                                <i data-lucide="headphones" class="w-3.5 h-3.5 text-brand-600"></i> ดูหนัง, ฟังเพลง
+                            </span>
+                            <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-sm flex items-center gap-1.5">
+                                <i data-lucide="home" class="w-3.5 h-3.5 text-brand-600"></i> ทำงานบ้าน
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Info -->
+                <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-semibold text-slate-900 mb-5 flex items-center gap-2">
+                            <i data-lucide="users" class="w-5 h-5 text-brand-600"></i>
+                            ข้อมูลครอบครัว
+                        </h3>
+                        <div class="space-y-5 text-sm">
+                            <div class="p-4 rounded-xl bg-white border border-slate-200/70">
+                                <div class="text-xs text-brand-600 font-semibold uppercase">บิดา</div>
+                                <div class="font-semibold text-slate-900 text-base mt-0.5">นายประกอบ ทาคำใจ</div>
+                                <div class="text-slate-500 mt-1">อาชีพ: รัฐวิสาหกิจ</div>
+                                <div class="text-slate-600 mt-1 flex items-center gap-1.5">
+                                    <i data-lucide="phone" class="w-3.5 h-3.5 text-slate-400"></i> 093-319-1078
+                                </div>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-white border border-slate-200/70">
+                                <div class="text-xs text-brand-600 font-semibold uppercase">มารดา</div>
+                                <div class="font-semibold text-slate-900 text-base mt-0.5">นางสาวนลิน ยางนอก</div>
+                                <div class="text-slate-500 mt-1">อาชีพ: ธุรกิจส่วนตัว</div>
+                                <div class="text-slate-600 mt-1 flex items-center gap-1.5">
+                                    <i data-lucide="phone" class="w-3.5 h-3.5 text-slate-400"></i> 065-724-7211
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inspiration Section -->
+    <section id="inspiration" class="py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+            <span class="text-brand-600 font-semibold text-sm tracking-wider uppercase">Statement of Purpose</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">แรงบันดาลใจสู่สาขาเทคนิคการแพทย์</h2>
+            <p class="text-slate-500 mt-2">ความมุ่งมั่นในการเข้าศึกษาต่อ คณะวิทยาศาสตร์ (สาขาเทคนิคการแพทย์) มหาวิทยาลัยนครพนม</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm hover:border-brand-300 transition-colors">
+                <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center mb-4">
+                    <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2">1. เหตุผลที่เลือกสาขาวิชา</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    นักเทคนิคการแพทย์เป็นบุคลากรหลักในการตรวจวิเคราะห์ทางห้องปฏิบัติการ (เลือด ปัสสาวะ สารคัดหลั่ง และเนื้อเยื่อ) เพื่อสนับสนุนการวินิจฉัยโรคของแพทย์ให้แม่นยำ ติดตามผลการรักษา เฝ้าระวังโรคระบาด รวมถึงการวิจัยและพัฒนาเทคโนโลยีทางการแพทย์เพื่อยกระดับสุขภาพของประชาชน
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm hover:border-brand-300 transition-colors">
+                <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center mb-4">
+                    <i data-lucide="flask-conical" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2">2. เป้าหมายในอนาคต</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    ด้วยความชื่นชอบในวิชาวิทยาศาสตร์และการทดลอง จึงตั้งใจศึกษาต่อที่มหาวิทยาลัยนครพนม เมื่อสำเร็จการศึกษาตั้งเป้าหมายในการปฏิบัติงานในห้องปฏิบัติการทางการแพทย์ ทั้งในโรงพยาบาลรัฐบาล เอกชน รวมถึงการต่อยอดเพื่อเปิดห้องปฏิบัติการเป็นของตนเองในอนาคต
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm hover:border-brand-300 transition-colors">
+                <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center mb-4">
+                    <i data-lucide="target" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2">3. ความตั้งใจและความมุ่งมั่น</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    พร้อมทุ่มเททั้งแรงกาย แรงใจ และเวลา เพื่อเรียนรู้และพัฒนาตนเองให้มีความรู้ความสามารถด้านวิชาชีพเทคนิคการแพทย์อย่างเต็มศักยภาพ เพื่อนำองค์ความรู้กลับมาสร้างประโยชน์สูงสุดให้แก่ครอบครัวและสังคม
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Academic Record Section -->
+    <section id="education" class="py-16 bg-white border-y border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-brand-600 font-semibold text-sm tracking-wider uppercase">Education & Transcript</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">ประวัติการศึกษาและผลการเรียน</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Education Timeline -->
+                <div class="lg:col-span-5 space-y-6">
+                    <h3 class="text-lg font-semibold text-slate-900 flex items-center gap-2">
+                        <i data-lucide="graduation-cap" class="w-5 h-5 text-brand-600"></i>
+                        เส้นทางการศึกษา
+                    </h3>
+
+                    <div class="relative pl-6 border-l-2 border-slate-200 space-y-6">
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-brand-600 ring-4 ring-brand-50"></span>
+                            <div class="text-xs font-semibold text-brand-600">ปัจจุบัน • มัธยมศึกษาตอนปลาย</div>
+                            <h4 class="font-bold text-slate-900 mt-0.5">โรงเรียนเทศบาล ๑ (สำนักงานสลากกินแบ่งรัฐบาลอุปถัมภ์)</h4>
+                            <p class="text-sm text-slate-500">แผนการเรียนวิทยาศาสตร์-คณิตศาสตร์</p>
+                        </div>
+
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-300 ring-4 ring-white"></span>
+                            <div class="text-xs font-semibold text-slate-500">มัธยมศึกษาตอนต้น</div>
+                            <h4 class="font-bold text-slate-900 mt-0.5">โรงเรียนเทศบาล ๑ (สำนักงานสลากกินแบ่งรัฐบาลอุปถัมภ์)</h4>
+                            <p class="text-sm text-slate-500">เทศบาลเมืองชุมแพ จ.ขอนแก่น</p>
+                        </div>
+
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-300 ring-4 ring-white"></span>
+                            <div class="text-xs font-semibold text-slate-500">ระดับประถมศึกษา</div>
+                            <h4 class="font-bold text-slate-900 mt-0.5">โรงเรียนชุมแพชนูปถัมภ์</h4>
+                            <p class="text-sm text-slate-500">อำเภอชุมแพ จ.ขอนแก่น</p>
+                        </div>
+
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-300 ring-4 ring-white"></span>
+                            <div class="text-xs font-semibold text-slate-500">ระดับอนุบาล</div>
+                            <h4 class="font-bold text-slate-900 mt-0.5">โรงเรียนอินทรวิทยา</h4>
+                            <p class="text-sm text-slate-500">อำเภอสีชมพู จ.ขอนแก่น</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GPAX & Subject Grades (ปพ.1) -->
+                <div class="lg:col-span-7 bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-100">
+                    <div class="flex flex-wrap items-center justify-between gap-4 mb-6 pb-6 border-b border-slate-200/80">
+                        <div>
+                            <h3 class="text-lg font-semibold text-slate-900">ระเบียนแสดงผลการเรียน (ปพ.1:พ)</h3>
+                            <p class="text-sm text-slate-500">ผลการเรียนเฉลี่ยสะสม 4 ภาคเรียน (62.5 หน่วยกิต)</p>
+                        </div>
+                        <div class="px-4 py-2 rounded-2xl bg-brand-600 text-white text-right shadow-sm">
+                            <div class="text-xs opacity-90">GPAX รวม</div>
+                            <div class="text-2xl font-bold leading-none mt-0.5">3.54</div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm">
+                        <!-- Highlighted Subjects -->
+                        <div class="p-3.5 rounded-xl bg-white border border-brand-200 flex items-center justify-between shadow-sm">
+                            <div>
+                                <div class="font-semibold text-slate-900">วิทยาศาสตร์</div>
+                                <div class="text-xs text-slate-400">25.5 หน่วยกิต</div>
+                            </div>
+                            <span class="font-bold text-brand-600 text-base">3.52</span>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-white border border-brand-200 flex items-center justify-between shadow-sm">
+                            <div>
+                                <div class="font-semibold text-slate-900">คณิตศาสตร์</div>
+                                <div class="text-xs text-slate-400">11.0 หน่วยกิต</div>
+                            </div>
+                            <span class="font-bold text-brand-600 text-base">3.54</span>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-white border border-slate-200/70 flex items-center justify-between">
+                            <div>
+                                <div class="font-medium text-slate-800">ภาษาต่างประเทศ</div>
+                                <div class="text-xs text-slate-400">8.0 หน่วยกิต</div>
+                            </div>
+                            <span class="font-semibold text-slate-700">3.50</span>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-white border border-slate-200/70 flex items-center justify-between">
+                            <div>
+                                <div class="font-medium text-slate-800">สังคมศึกษา ศาสนาฯ</div>
+                                <div class="text-xs text-slate-400">6.0 หน่วยกิต</div>
+                            </div>
+                            <span class="font-semibold text-slate-700">3.50</span>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-white border border-slate-200/70 flex items-center justify-between">
+                            <div>
+                                <div class="font-medium text-slate-800">ภาษาไทย</div>
+                                <div class="text-xs text-slate-400">5.0 หน่วยกิต</div>
+                            </div>
+                            <span class="font-semibold text-slate-700">3.30</span>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-white border border-slate-200/70 flex items-center justify-between">
+                            <div>
+                                <div class="font-medium text-slate-800">ศิลปะ</div>
+                                <div class="text-xs text-slate-400">3.0 หน่วยกิต</div>
+                            </div>
+                            <span class="font-semibold text-slate-700">3.91</span>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-white border border-slate-200/70 flex items-center justify-between">
+                            <div>
+                                <div class="font-medium text-slate-800">สุขศึกษาและพลศึกษา</div>
+                                <div class="text-xs text-slate-400">2.0 หน่วยกิต</div>
+                            </div>
+                            <span class="font-semibold text-slate-700">3.87</span>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-white border border-slate-200/70 flex items-center justify-between">
+                            <div>
+                                <div class="font-medium text-slate-800">การงานอาชีพฯ</div>
+                                <div class="text-xs text-slate-400">2.0 หน่วยกิต</div>
+                            </div>
+                            <span class="font-semibold text-slate-700">3.87</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities & Certificates Section -->
+    <section id="activities" class="py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+                <span class="text-brand-600 font-semibold text-sm tracking-wider uppercase">Achievements & Activities</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">ผลงาน เกียรติบัตร และจิตอาสา</h2>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="inline-flex flex-wrap gap-2 bg-white p-1.5 rounded-xl border border-slate-200/80 shadow-sm">
+                <button onclick="filterCards('all')" class="filter-btn active px-4 py-1.5 rounded-lg text-sm font-medium bg-slate-900 text-white transition-all" data-filter="all">
+                    ทั้งหมด
+                </button>
+                <button onclick="filterCards('medical')" class="filter-btn px-4 py-1.5 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100 transition-all" data-filter="medical">
+                    จิตอาสา & วิทย์ฯ
+                </button>
+                <button onclick="filterCards('leadership')" class="filter-btn px-4 py-1.5 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100 transition-all" data-filter="leadership">
+                    กิจกรรม & ผู้นำ
+                </button>
+            </div>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="activities-grid">
+            
+            <!-- Highlight Card: Hospital Volunteer -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border-2 border-brand-500/40 shadow-sm hover:shadow-md transition-all relative" data-category="medical">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-semibold">
+                        ไฮไลท์ด้านสาธารณสุข
+                    </span>
+                    <span class="text-xs text-slate-400">ก.ย. - ต.ค. 2567</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    ฝึกประสบการณ์จิตอาสา โรงพยาบาลชุมแพ (10 วัน)
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    ปฏิบัติงานจิตอาสาด้านการสาธารณสุขและบริการสุขภาพ ณ <strong>กลุ่มงานเทคนิคการแพทย์และพยาธิวิทยา</strong>, กลุ่มงานผู้ป่วยอุบัติเหตุและฉุกเฉิน, กลุ่มงานพยาบาล, อาชีวเวชกรรม และจักษุวิทยา
+                </p>
+            </div>
+
+            <!-- Science Project Regional -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-all" data-category="medical">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-semibold flex items-center gap-1">
+                        <i data-lucide="award" class="w-3.5 h-3.5"></i> เหรียญทอง ลำดับที่ 11
+                    </span>
+                    <span class="text-xs text-slate-400">ก.ค. 2567</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    ประกวดโครงงานวิทยาศาสตร์ ระดับภาคตะวันออกเฉียงเหนือ
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    ตัวแทนโรงเรียนแข่งขันทักษะทางวิชาการ ระดับภาคตะวันออกเฉียงเหนือ ครั้งที่ 29 ณ เทศบาลนครอุดรธานี กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี ระดับชั้น ม.4-6
+                </p>
+            </div>
+
+            <!-- Science Project Provincial -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-all" data-category="medical">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-semibold flex items-center gap-1">
+                        <i data-lucide="award" class="w-3.5 h-3.5"></i> เหรียญทอง ลำดับที่ 4
+                    </span>
+                    <span class="text-xs text-slate-400">ก.ย. 2567</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    งานศิลปหัตถกรรมนักเรียน ครั้งที่ 72 จ.ขอนแก่น
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    ได้รับรางวัลชนะเลิศระดับเหรียญทอง ลำดับที่ 4 การประกวดโครงงานวิทยาศาสตร์ ประเภทสิ่งประดิษฐ์ ระดับชั้น ม.4-6 สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาขอนแก่น
+                </p>
+            </div>
+
+            <!-- Science Genius Competition -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-all" data-category="medical">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+                        รางวัลชมเชย ลำดับที่ 4
+                    </span>
+                    <span class="text-xs text-slate-400">ก.พ. 2568</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    การแข่งขันอัจฉริยภาพทางวิทยาศาสตร์
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    เป็นตัวแทนโรงเรียนเข้าร่วมการแข่งขันอัจฉริยภาพทางวิทยาศาสตร์ ระดับมัธยมศึกษาตอนปลาย โครงการแข่งขันทักษะวิชาการ ประจำปีการศึกษา 2567
+                </p>
+            </div>
+
+            <!-- DNA Extraction & STEM -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-all" data-category="medical">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-semibold">
+                        ทักษะปฏิบัติการแล็บ
+                    </span>
+                    <span class="text-xs text-slate-400">ส.ค. 2568</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    ปฏิบัติการแยก DNA ของกล้วย & STEM ศึกษา
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    ทำการทดลองสกัดและแยก DNA ในกิจกรรม Walk Rally ค่ายพี่สานฝันสู่รั้วมหาวิทยาลัย และผ่านการอบรมกิจกรรมการเรียนรู้แบบ STEM ศึกษา ระดับชั้น ม.ปลาย
+                </p>
+            </div>
+
+            <!-- Science Day Recycled Outfit -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-all" data-category="leadership">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">
+                        รองชนะเลิศอันดับ 2
+                    </span>
+                    <span class="text-xs text-slate-400">วันวิทยาศาสตร์</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    ประกวดชุดรีไซเคิล กิจกรรมวันวิทยาศาสตร์
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    ออกแบบและสร้างสรรค์ชุดรีไซเคิลเพื่อรณรงค์ด้านสิ่งแวดล้อมและความคิดสร้างสรรค์ทางวิทยาศาสตร์ ได้รับรางวัลรองชนะเลิศอันดับ 2
+                </p>
+            </div>
+
+            <!-- Wai Kru Winner -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-all" data-category="leadership">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-semibold">
+                        ชนะเลิศอันดับ 1
+                    </span>
+                    <span class="text-xs text-slate-400">ปีการศึกษา 2568</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    ตัวแทนถือพานไหว้ครู ประเภทสวยงาม
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    ได้รับเกียรติเป็นตัวแทนถือพานไหว้ครู ประจำปีการศึกษา 2568 และได้รับรางวัลชนะเลิศ ประเภทสวยงาม ลำดับที่ 1
+                </p>
+            </div>
+
+            <!-- Mother's Day Poem -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-all" data-category="leadership">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+                        รองชนะเลิศอันดับ 2
+                    </span>
+                    <span class="text-xs text-slate-400">ส.ค. 2567</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    ประกวดแต่งกลอนวันแม่แห่งชาติ
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    ได้รับรางวัลรองชนะเลิศอันดับ 2 กิจกรรมประกวดแต่งกลอนวันแม่ เนื่องในวันแม่แห่งชาติ 12 สิงหาคม 2567
+                </p>
+            </div>
+
+            <!-- Leadership & Ethics -->
+            <div class="activity-card group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-all" data-category="leadership">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+                        ภาวะผู้นำ & จิตสาธารณะ
+                    </span>
+                    <span class="text-xs text-slate-400">2566 - 2568</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">
+                    กิจกรรมพัฒนาผู้เรียนและบำเพ็ญประโยชน์
+                </h3>
+                <ul class="text-sm text-slate-600 space-y-1.5 list-disc list-inside">
+                    <li>พี่ Staff สี และได้รับคัดเลือกเป็น "ธิดาสี" กีฬาสีโรงเรียน</li>
+                    <li>Staff โครงการเดินทางไกลอยู่ค่ายพักแรมลูกเสือ-เนตรนารี</li>
+                    <li>ตัวแทนถวายเทียนพรรษา ประจำปีการศึกษา 2568</li>
+                    <li>อบรมส่งเสริมคุณธรรมจริยธรรม และโครงการขับขี่ปลอดภัย จ.ขอนแก่น</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 pb-12 border-b border-slate-800">
+                <div>
+                    <span class="text-brand-400 font-semibold text-sm tracking-wider uppercase">Contact</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">ช่องทางการติดต่อ</h2>
+                    <p class="text-slate-400 mt-3 max-w-md text-sm leading-relaxed">
+                        ขอบพระคุณคณะกรรมการทุกท่านที่สละเวลาพิจารณาแฟ้มสะสมผลงาน สามารถติดต่อสอบถามข้อมูลเพิ่มเติมได้ตามช่องทางด้านล่างนี้
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <a href="tel:0855090367" class="p-4 rounded-2xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/80 transition-colors flex items-center gap-3.5">
+                        <div class="w-10 h-10 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-400">โทรศัพท์</div>
+                            <div class="font-medium text-white text-sm">085-509-0367</div>
+                        </div>
+                    </a>
+
+                    <a href="mailto:Arisa180950@gmail.com" class="p-4 rounded-2xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/80 transition-colors flex items-center gap-3.5">
+                        <div class="w-10 h-10 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <div class="overflow-hidden">
+                            <div class="text-xs text-slate-400">อีเมล</div>
+                            <div class="font-medium text-white text-sm truncate">Arisa180950@gmail.com</div>
+                        </div>
+                    </a>
+
+                    <div class="p-4 rounded-2xl bg-slate-800/70 border border-slate-700/80 flex items-center gap-3.5">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-400">Line ID</div>
+                            <div class="font-medium text-white text-sm">arisa 18</div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-800/70 border border-slate-700/80 flex items-center gap-3.5">
+                        <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-400">Facebook</div>
+                            <div class="font-medium text-white text-sm">Arisa Yangnok</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <div>© 2025 นางสาวอริสา ยางนอก • Portfolio คณะวิทยาศาสตร์ สาขาเทคนิคการแพทย์ มหาวิทยาลัยนครพนม</div>
+                <div>ออกแบบและพัฒนาด้วย HTML & Tailwind CSS</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Filter Activities Cards
+        function filterCards(category) {
+            const cards = document.querySelectorAll('.activity-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            // Update active button styling
+            buttons.forEach(btn => {
+                if (btn.getAttribute('data-filter') === category) {
+                    btn.classList.add('bg-slate-900', 'text-white');
+                    btn.classList.remove('text-slate-600', 'hover:bg-slate-100');
+                } else {
+                    btn.classList.remove('bg-slate-900', 'text-white');
+                    btn.classList.add('text-slate-600', 'hover:bg-slate-100');
+                }
+            });
+
+            // Show/Hide cards
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
